@@ -1,0 +1,24 @@
+date,headline,sentiment_label,sentiment_score,event_type,asset,direction,impact_strength,time_horizon,risk_flags,confidence
+2023-09-01,:05,neutral,0.0,unknown,unknown,neutral,0.0,short_term,,0.0
+2023-09-03,Bitcoin ordinals: Key risks and rewards for investors,neutral,0.0,market,BTC,neutral,0.3,medium_term,,0.7
+2023-09-04,How Ethereum’s deflationary model works post-merge,positive,0.7,technology,ETH,bullish,0.6,long_term,,0.8
+2023-09-04,Bitcoin mining profitability: Key insights for investors,neutral,0.0,market,BTC,neutral,0.2,short_term,,0.7
+2023-09-04,Bitcoin’s DeFi revolution: RGB and Taro promise scalability and privacy,positive,0.8,technology,BTC,bullish,0.7,medium_term,,0.9
+2023-09-06,How to protect Ethereum investments from MEV-induced losses,negative,-0.3,security,ETH,bearish,0.4,short_term,hack,0.8
+2023-09-23,How Ethereum’s EVM evolution impacts blockchain and smart contracts,positive,0.7,technology,ETH,bullish,0.6,medium_term,,0.8
+2023-12-21,‘MS Drainer’ scammers used Google Ads to swipe $59M in crypto: Report,negative,-0.8,security,market,bearish,0.7,short_term,hack,0.9
+2023-12-21,El Salvador passes law offering citizenship to Bitcoin investors: Report,positive,0.8,regulation,BTC,bullish,0.7,medium_term,,0.9
+2023-12-21,Does Bitcoin's dominance drop hint at full-blown altcoin season?,neutral,0.0,market,BTC,neutral,0.5,short_term,,0.7
+2023-12-21,"Bitcoin price fails to grasp $45K, but derivatives markets signal traders’ optimism",positive,0.5,market,BTC,bullish,0.6,short_term,,0.8
+2023-12-21,"Circle, Coinbase receive French regulatory approvals",positive,0.8,regulation,market,bullish,0.7,medium_term,regulation,0.9
+2023-12-21,World Mobile tests balloon to deliver telecom service in Mozambique,neutral,0.0,technology,unknown,neutral,0.0,long_term,,0.7
+2023-12-22,"SIM swappers hit Manifold Trading, Rug Radio founders ahead of holidays",negative,-0.8,security,unknown,bearish,0.6,short_term,hack,0.9
+2023-12-22,"Solana surge continues, now flipping Binance’s BNB in market cap",positive,0.8,market,specific_token,bullish,0.7,short_term,,0.9
+2023-12-22,Coinbase could serve as TradFi’s ‘index play on crypto’ — Analyst,positive,0.7,adoption,market,bullish,0.6,medium_term,,0.8
+2023-12-22,Global securities body report isn’t a death knell for DeFi — Analyst,neutral,0.0,regulation,market,neutral,0.2,short_term,regulation,0.8
+2023-12-22,Elon Musk says X will launch payment services by mid-2024,positive,0.7,adoption,market,bullish,0.6,medium_term,,0.8
+2023-12-22,"Decentralized ID, ZK-proofs are key to safety for refugees — UN agency",positive,0.7,adoption,unknown,bullish,0.5,medium_term,,0.8
+2023-12-23,Key industry figures predict the future of DeFi in 2024,neutral,0.0,adoption,market,neutral,0.3,long_term,,0.7
+2023-12-24,7 Santas and 7 Grinches: The crypto heroes and villains of 2023,neutral,0.0,other,unknown,neutral,0.0,short_term,,0.5
+2023-12-25,The year of ZK-proofs: 4 layer 2s that helped Ethereum scale in 2023 ,positive,0.8,technology,ETH,bullish,0.7,medium_term,,0.9
+2023-12-25,Christmas dinner crypto talk: The menu promises to be much better this year,positive,0.3,other,unknown,neutral,0.1,short_term,,0.6
